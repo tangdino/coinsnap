@@ -1,0 +1,1 @@
+{"description":"CoinSnap — one card a day to understand one coin. A consumer-friendly card feed and 'what if' history tool. Data by CoinGecko API.","engines":{"node":">=20"},"name":"coinsnap","private":true,"scripts":{"start":"node src/server.js"},"type":"commonjs","version":"1.0.0"}
